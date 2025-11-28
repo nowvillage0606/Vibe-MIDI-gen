@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Vibe-MIDI-gen MVP</title>
+  </head>
+  <body>
+    <h1>Vibe-MIDI-gen MVP</h1>
+    <p>テキスト譜（v1）をここに貼って「再生」してみてね。</p>
+
+    <textarea id="score" rows="12" cols="60">
+title：iiaru_sample
+tempo_bpm：145
+time_signature：4/4
+steps_per_bar：16
+
+メロディ
+base_pitch：C4
+patterns
+"D-C-D-**D--D--DD",
+"C-D-D-**F-G-F-C-"
+    </textarea>
+    <br />
+    <button id="playBtn">再生</button>
+
+    <script src="main.js"></script>
+  </body>
+</html>
